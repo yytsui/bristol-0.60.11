@@ -38,9 +38,11 @@
 #include <string.h>
 
 #ifdef _BRISTOL_JACK
-#if (BRISTOL_HAS_ALSA == 1)
-#include <alsa/iatomic.h>
-#endif
+/*
+ * <alsa/iatomic.h> was removed from modern alsa-lib. The atomic code below is
+ * dead (guarded by the never-defined DONT_USE_THIS), so the header is not
+ * needed. Include dropped to build against current alsa-lib.
+ */
 
 /*
  * Drop this atomic stuff, it comes from the ALSA library and it not present on
