@@ -1,0 +1,68 @@
+site_name: Bristol Developer Guide
+site_description: How the Bristol synthesiser emulator works, and how to add your own synth
+site_author: Bristol developers
+docs_dir: docs
+use_directory_urls: true
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Architecture:
+      - Overview: architecture/overview.md
+      - The engine (bristol): architecture/engine.md
+      - The GUI (brighton): architecture/gui.md
+      - The control protocol: architecture/protocol.md
+      - Memory & bitmaps: architecture/memory-and-bitmaps.md
+  - Building & running:
+      - Building: build/building.md
+      - Running: build/running.md
+  - Guides:
+      - Add a synthesizer: guides/add-a-synthesizer.md
+  - Reference:
+      - Operator palette: reference/operator-palette.md
+      - Synth registry: reference/synth-registry.md

@@ -25,3 +25,7 @@ bin/startBristol
 /brighton/brighton
 /bristol/bristol
 bin/bristoljackstats
+
+# mkdocs developer site
+/site/
+/.venv-docs/
