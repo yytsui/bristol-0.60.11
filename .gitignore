@@ -1,0 +1,26 @@
+# configure output
+config.log
+config.status
+config.h
+stamp-h1
+libtool
+
+# generated per-directory Makefiles (keep Makefile.am / Makefile.in)
+Makefile
+bin/startBristol
+
+# autotools / libtool build dirs
+.deps/
+.libs/
+
+# compiled objects and libraries
+*.o
+*.lo
+*.la
+*.a
+*.so
+*.so.*
+
+# final binaries
+/brighton/brighton
+/bristol/bristol
