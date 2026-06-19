@@ -1,0 +1,59 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.bristol.synth"
+4    android:versionCode="1"
+5    android:versionName="0.1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+11-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:4:5-80
+11-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:4:22-77
+12
+13    <uses-feature
+13-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:5:5-83
+14        android:name="android.software.midi"
+14-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:5:19-55
+15        android:required="false" />
+15-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:5:56-80
+16
+17    <application
+17-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:7:5-24:19
+18        android:name="com.rmsl.juce.JuceApp"
+18-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:8:9-45
+19        android:allowBackup="true"
+19-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:10:9-35
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:hardwareAccelerated="true"
+22-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:11:9-43
+23        android:label="Bristol" >
+23-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:9:9-32
+24        <activity
+24-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:13:9-23:20
+25            android:name="com.rmsl.juce.JuceActivity"
+25-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:14:13-54
+26            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|uiMode|navigation"
+26-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:18:13-114
+27            android:exported="true"
+27-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:16:13-36
+28            android:label="Bristol"
+28-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:15:13-36
+29            android:launchMode="singleTask" >
+29-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:17:13-44
+30            <intent-filter>
+30-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:19:13-22:29
+31                <action android:name="android.intent.action.MAIN" />
+31-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:20:17-69
+31-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:20:25-66
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:21:17-77
+33-->/home/admin/projects/bristol-0.60.11/juceport/android/app/src/main/AndroidManifest.xml:21:27-74
+34            </intent-filter>
+35        </activity>
+36    </application>
+37
+38</manifest>
