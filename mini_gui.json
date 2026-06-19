@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Osc Mod 1",
+    "device": "2",
+    "x": "R2 - 13",
+    "y": 40,
+    "width": 40,
+    "height": "0",
+    "from": "1",
+    "to": "0",
+    "def": "0",
+    "image": "0"
+  },
+  {
+    "name": "Osc Mod 2",
+    "device": "2",
+    "x": "R2 + 97",
+    "y": 40,
+    "width": 40,
+    "height": "0",
+    "from": "1",
+    "to": "0",
+    "def": "0",
+    "image": "0"
+  },
+  {
+    "name": "Osc 3 LFO",
+    "device": "2",
+    "x": "R5 + 15",
+    "y": 16,
+    "width": 110,
+    "height": "0",
+    "from": "1",
+    "to": "0",
+    "def": "0",
+    "image": "0"
+  },
+  {
+    "name": "Filter Mod1",
+    "device": "2",
+    "x": "R1 + 30",
+    "y": 40,
+    "width": 40,
+    "height": "0",
+    "from": "1",
+    "to": "0",
+    "def": "0",
+    "image": "0"
+  },
+  {
+    "name": "Filter Velocity",
+    "device": "2",
+    "x": "R1 + 170",
+    "y": 40,
+    "width": 40,
+    "height": "0",
+    "from": "1",
+    "to": "0",
+    "def": "0",
+    "image": "0"
+  }
+]
