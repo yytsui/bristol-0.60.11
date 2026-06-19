@@ -29,3 +29,8 @@ bin/bristoljackstats
 # mkdocs developer site
 /site/
 /.venv-docs/
+
+
+# Added by cargo
+
+/target
